@@ -30,4 +30,4 @@ User-agent: Amazonbot
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://sahilraiii.github.io/sahil-rai-personal-site/sitemap.xml
+Sitemap: https://www.sahilrai.space/sitemap.xml
